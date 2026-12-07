@@ -21,8 +21,8 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const route = await getRoute(slug);
   if (!route) return {};
   return {
-    title: `${route.originName}から${route.destinationName}の高速バス・夜行バス比較`,
-    description: `${route.originName}発${route.destinationName}行き高速バスの料金相場、最安値、残席、快眠スコア、定時率、口コミを比較。到着後の乗り換えも確認できます。`,
+    title: `${route.originName}発 ${route.destinationName}行き 夜行バス・高速バスの格安比較｜最安料金・残席`,
+    description: `${route.originName}発${route.destinationName}行きの夜行バス・高速バスを格安で比較。最安値・料金相場・残席に、快眠スコア・定時率・口コミまで。到着後の乗り換えも確認できます。`,
     alternates: { canonical: `/routes/${slug}` },
   };
 }
